@@ -29,13 +29,18 @@ The dot plot view is shows a 2D self correlation, comparing the zoom region with
 Loosely based on Cantor.Dust, Binary Viewer was developed after seeing a demo of Cantor.Dust but receiving no response regarding availability.
 
 Since Cantor.Dust was demoed, other tools with have similar functionality became available.
+
 https://github.com/devttys0/binwalk/wiki/Quick-Start-Guide
 https://sites.google.com/site/xxcantorxdustxx/home
+
 https://github.com/wapiflapi/binglide
+
 https://github.com/wapiflapi/veles
 
 The beginnings of Cantor.Dust was Greg Conti's work
+
 https://github.com/rebelbot/binvis
+
 https://media.blackhat.com/bh-us-10/whitepapers/Bratus_Conti/BlackHat-USA-2010-Bratus-Conti-Taxonomy-wp.pdf
 
 Even earlier are dotplots for RE'ing, here Dan Kaminsky's Blackops talk
